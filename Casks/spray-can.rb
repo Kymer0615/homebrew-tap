@@ -1,6 +1,6 @@
 cask "spray-can" do
-  version "0.1.24"
-  sha256 "6f66f8e82ade145e1a10b1a25e4f78f553b8ccf9fd614353dac48ed4e465001a"
+  version "0.1.25"
+  sha256 "33251f41bd272abf33b393684cc80015c1fbf4480cc040fc9c6effa1bc21bc01"
 
   url "https://github.com/Kymer0615/spray_can/releases/download/v#{version}/SprayCan-#{version}-universal.zip"
   name "Spray Can"
